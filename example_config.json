@@ -1,0 +1,1 @@
+{"hosts": ["https://example.com", "https://testsite.local", "https://app.example.com"], "max_concurrent_scans": 2, "scan_interval_hours": 24, "scan_name_prefix": "burptomator_auto", "output_dir": "./scan_results"}
